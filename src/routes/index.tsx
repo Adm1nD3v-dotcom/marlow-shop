@@ -31,7 +31,7 @@ function Home() {
             Light the yard.<br />Keep the night.
           </h1>
           <p className="mt-5 max-w-md text-base leading-relaxed text-bone/80 sm:text-lg">
-            One pay. Two boxes. The evening kit is Halo lantern + 10m Filament solar lights for {kitPrice}. Save $5 vs buying apart.
+            Free tracked US shipping. 14-day photo-to-reship. One pay. Two boxes. The evening kit is Halo lantern + 10m Filament solar lights for {kitPrice}. Save $5 vs buying apart.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             {kitUrl ? (
