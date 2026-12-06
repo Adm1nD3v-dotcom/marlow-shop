@@ -12,7 +12,7 @@ const posts = [
     price: "$62",
     sku: "marlow_kit",
     caption:
-      "One click to Stripe. Free tracked US shipping. 14-day photo-to-reship if wrong. Evening kit $62 — 1 Halo rechargeable patio lantern (USB-C, 8hr amber, IPX4) + 1 Filament 10m solar string. $5 under buying apart. Table and pergola. Buy the kit:",
+      "One Stripe pay. Free tracked US shipping. 14-day photo-to-reship. Evening kit $62 — Halo rechargeable patio lantern (USB-C, 8hr amber, IPX4) + 10m Filament solar string. Table + pergola. $5 under buying separate. Ships from US warehouse when charge clears. Buy now:",
   },
   {
     id: "halo",
@@ -20,7 +20,7 @@ const posts = [
     price: "$39",
     sku: "marlow_halo",
     caption:
-      "Halo — rechargeable patio lantern for the table. USB-C, 8hr amber, IPX4. $39. Free tracked US shipping. Card on Stripe. Holds the evening. Get yours:",
+      "Halo — the rechargeable patio lantern that holds the table. USB-C, 8hr amber, IPX4. $39. Free tracked US shipping. Card on Stripe. No outdoor outlet needed. Get the lantern:",
   },
   {
     id: "filament",
@@ -28,7 +28,7 @@ const posts = [
     price: "$28",
     sku: "marlow_filament",
     caption:
-      "Filament — 10m solar string lights. Dusk-to-dawn, no outdoor outlet. $28. Free tracked US shipping. Card on Stripe. Finish the pergola. Buy the string:",
+      "Filament — 10m solar string lights. Dusk-to-dawn, no plug. $28. Free tracked US shipping. Finish the pergola quietly. Card on Stripe. Buy the string:",
   },
   {
     id: "drift",
@@ -36,7 +36,7 @@ const posts = [
     price: "$24",
     sku: "marlow_drift",
     caption:
-      "Drift — 10L roll-top dry bag in matte sage. Keep the night kit dry. $24. Free tracked US shipping. Card on Stripe. Grab it:",
+      "Drift — 10L roll-top dry bag in matte sage. Keeps the night kit dry. $24. Free tracked US shipping. Card on Stripe. Grab it:",
   },
   {
     id: "shore",
@@ -52,7 +52,7 @@ const posts = [
     price: "$16",
     sku: "marlow_vesper",
     caption:
-      "Vesper — amber glass patio oil, two-pack. A quieter table. $16. Free tracked US shipping. Card on Stripe. Add to the evening:",
+      "Vesper — amber glass patio oil, two-pack. Quieter table. $16. Free tracked US shipping. Card on Stripe. Add to the evening:",
   },
   {
     id: "kiln",
@@ -84,7 +84,7 @@ const posts = [
     price: "$34",
     sku: "marlow_ember",
     caption:
-      "Ember — LED flame in smoked glass. No heat, no oil. The indoor dusk. $34. Free tracked US shipping. Card on Stripe. Light it up:",
+      "Ember — LED flame in smoked glass. No heat, no oil. Indoor dusk. $34. Free tracked US shipping. Card on Stripe. Light it up:",
   },
   {
     id: "field",
