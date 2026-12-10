@@ -12,7 +12,7 @@ const posts = [
     price: "$62",
     sku: "marlow_kit",
     caption:
-      "One click to Stripe. Free tracked US shipping. 14-day photo-to-reship. Evening kit $62 — pack 1 Halo rechargeable patio lantern (USB-C, 8hr amber, IPX4) + 1 Filament 10m solar string when charge clears. Table + pergola. $5 under buying apart. Buy the kit:",
+      "One Stripe click. Free tracked US shipping. 14-day photo-to-reship. Evening kit $62 — 1 Halo rechargeable patio lantern (USB-C, 8hr amber, IPX4) + 1 Filament 10m solar string. Table and pergola in one order. $5 under buying apart. We pack both when the charge clears. Get the kit:",
   },
   {
     id: "halo",
