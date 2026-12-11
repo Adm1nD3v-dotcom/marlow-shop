@@ -12,7 +12,7 @@ const posts = [
     price: "$62",
     sku: "marlow_kit",
     caption:
-      "One Stripe click. Free tracked US shipping. 14-day photo-to-reship. Evening kit $62 — 1 Halo rechargeable patio lantern (USB-C, 8hr amber, IPX4) + 1 Filament 10m solar string. Table and pergola in one order. $5 under buying apart. We pack both when the charge clears. Get the kit:",
+      "One click to Stripe. Free tracked US shipping. 14-day photo-to-reship if wrong. Evening kit $62 — 1 Halo rechargeable patio lantern (USB-C, 8hr amber, IPX4) + 1 Filament 10m solar string. $5 under buying apart. Table and pergola. Buy the kit:",
   },
   {
     id: "halo",
@@ -20,7 +20,7 @@ const posts = [
     price: "$39",
     sku: "marlow_halo",
     caption:
-      "Halo — the rechargeable patio lantern that holds the table. USB-C, 8hr amber, IPX4. $39. Free tracked US shipping. Card on Stripe. No outdoor outlet needed. Get the lantern:",
+      "Halo — rechargeable patio lantern for the table. USB-C, 8hr amber, IPX4. $39. Free tracked US shipping. Card on Stripe. Holds the evening. Get yours:",
   },
   {
     id: "filament",
@@ -28,7 +28,7 @@ const posts = [
     price: "$28",
     sku: "marlow_filament",
     caption:
-      "Filament — 10m solar string lights. Dusk-to-dawn, no plug. $28. Free tracked US shipping. Finish the pergola quietly. Card on Stripe. Buy the string:",
+      "Filament — 10m solar string lights. Dusk-to-dawn, no plug. $28. Free tracked US shipping. Finish the pergola. Card on Stripe. Buy the string:",
   },
   {
     id: "drift",
