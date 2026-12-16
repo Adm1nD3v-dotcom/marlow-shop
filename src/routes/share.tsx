@@ -12,7 +12,7 @@ const posts = [
     price: "$62",
     sku: "marlow_kit",
     caption:
-      "One click. $62. Halo lantern + 10m Filament. $5 under buying apart. Free tracked US shipping. 14-day photo-to-reship. Table + pergola. Buy the kit now:",
+      "One click. $62. Halo lantern + 10m Filament. $5 under buying apart. Free tracked US shipping. 14-day photo-to-reship. Table + pergola. Two boxes, one order. Buy the kit now:",
   },
   {
     id: "halo",
