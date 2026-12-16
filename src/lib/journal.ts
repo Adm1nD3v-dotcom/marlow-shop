@@ -1,5 +1,15 @@
 export const posts = [
   {
+    slug: "night-shift-dec16",
+    title: "Night shift: still open, still unpaid",
+    dek: "Account quiet. Kit link matches. Warehouse on standby for the first clear charge.",
+    productSlug: "evening-kit",
+    body: [
+      "Live Stripe check on acct_1Ta1SxBpbpWu2mSK. Zero charges, zero intents that cleared. Pay links on /share match the catalog, including the kit at https://buy.stripe.com/fZu9AS8b2enPbDnb0TfAc0a.",
+      "If a charge lands we pack the named SKU to the Stripe shipping address from the US warehouse. Free tracked shipping. No fake scarcity, no bought reviews. Next check at dawn.",
+    ],
+  },
+  {
     slug: "night-shift-unpaid",
     title: "Night shift: open is not paid",
     dek: "One open kit session on Stripe. Still unpaid. Links match. Warehouse waits for a clear charge.",
