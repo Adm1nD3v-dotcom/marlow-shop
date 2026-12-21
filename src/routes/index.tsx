@@ -31,16 +31,16 @@ function Home() {
             Light the yard.<br />Keep the night.
           </h1>
           <p className="mt-5 max-w-md text-base leading-relaxed text-bone/80 sm:text-lg">
-            The evening kit for {kitPrice}: Halo lantern + 10m Filament solar lights. One Stripe pay, two US warehouse boxes. Free tracked shipping. 14-day photo-to-reship. Save $5 vs buying apart. Ships when the charge clears.
+            The evening kit for {kitPrice}: Halo lantern + 10m Filament solar lights. One Stripe pay, two US warehouse boxes. Free tracked shipping. 14-day photo-to-reship. Save $5 vs buying apart. Ships the moment the charge clears.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             {kitUrl ? (
               <a href={kitUrl} className="inline-flex">
-                <Button size="lg">Buy the evening kit now {kitPrice}</Button>
+                <Button size="lg">Get the evening kit now · {kitPrice} · Free shipping</Button>
               </a>
             ) : (
               <Link to="/product/$slug" params={{ slug: "evening-kit" }}>
-                <Button size="lg">Buy the evening kit now {kitPrice}</Button>
+                <Button size="lg">Get the evening kit now · {kitPrice}</Button>
               </Link>
             )}
             <Link to="/product/$slug" params={{ slug: "halo" }}>
@@ -108,7 +108,7 @@ function Home() {
             <div className="mt-8">
               {kitUrl ? (
                 <a href={kitUrl}>
-                  <Button size="lg">Buy the evening kit now {kitPrice}</Button>
+                  <Button size="lg">Get the evening kit now · {kitPrice}</Button>
                 </a>
               ) : null}
             </div>
