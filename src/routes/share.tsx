@@ -12,7 +12,7 @@ const posts = [
     price: "$62",
     sku: "marlow_kit",
     caption:
-      "One Stripe pay finishes the yard: Halo lantern for the table + 10m Filament solar for the pergola. $62 — $5 under buying apart. Two boxes from the US warehouse. Free tracked shipping. 14-day photo-to-reship. Ships the moment the charge clears. Get the evening kit now:",
+      "One Stripe pay finishes the yard: Halo lantern for the table + 10m Filament solar for the pergola. $62 — $5 under buying apart. Two boxes from the US warehouse. Free tracked shipping. 14-day photo-to-reship. Ships the moment the charge clears. Get the evening kit:",
   },
   {
     id: "halo",
@@ -20,7 +20,7 @@ const posts = [
     price: "$39",
     sku: "marlow_halo",
     caption:
-      "Halo — rechargeable patio lantern for the table. USB-C, 8hr amber, IPX4. $39. Free tracked US shipping. Card on Stripe. Holds the evening. Get yours now:",
+      "Halo — rechargeable patio lantern for the table. USB-C, 8hr amber, IPX4. $39. Free tracked US shipping. Card on Stripe. Holds the evening. Get yours:",
   },
   {
     id: "filament",
@@ -28,7 +28,7 @@ const posts = [
     price: "$28",
     sku: "marlow_filament",
     caption:
-      "Filament — 10m solar string lights. Dusk-to-dawn, no plug. $28. Free tracked US shipping. Finish the pergola. Card on Stripe. Buy the string now:",
+      "Filament — 10m solar string lights. Dusk-to-dawn, no plug. $28. Free tracked US shipping. Finish the pergola. Card on Stripe. Buy the string:",
   },
   {
     id: "drift",
