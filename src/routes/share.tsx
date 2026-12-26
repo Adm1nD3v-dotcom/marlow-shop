@@ -12,7 +12,7 @@ const posts = [
     price: "$62",
     sku: "marlow_kit",
     caption:
-      "One Stripe pay finishes the table and the pergola: Halo rechargeable lantern + 10m Filament solar string. $62 — $5 under separate. Two boxes from the US warehouse. Free tracked shipping. 14-day photo-to-reship. Ships the moment the charge clears. Get the evening kit:",
+      "Afternoon light, evening hold. One Stripe pay finishes the table and the pergola: Halo rechargeable lantern + 10m Filament solar string. $62 — $5 under separate. Two boxes from the US warehouse. Free tracked shipping. 14-day photo-to-reship. Ships the moment the charge clears. Get the evening kit:",
   },
   {
     id: "halo",
