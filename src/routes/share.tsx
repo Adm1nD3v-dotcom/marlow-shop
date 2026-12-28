@@ -12,7 +12,7 @@ const posts = [
     price: "$62",
     sku: "marlow_kit",
     caption:
-      "One Stripe pay finishes the yard for tonight: Halo lantern on the table + 10m Filament across the pergola. $62 — $5 under buying apart. Two boxes from the US warehouse. Free tracked shipping. 14-day photo-to-reship. Ships the moment the charge clears. Get the evening kit:",
+      "Finish the table and the pergola for $62 tonight. Halo rechargeable lantern (USB-C, eight-hour amber) + 10m Filament solar string. $5 under buying them apart. Two boxes from the US warehouse. Free tracked shipping. 14-day photo-to-reship. Card on Stripe — we pack the moment the charge clears. Get the evening kit:",
   },
   {
     id: "halo",
