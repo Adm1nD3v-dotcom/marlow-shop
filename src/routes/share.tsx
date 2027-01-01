@@ -20,7 +20,7 @@ const posts = [
     price: "$39",
     sku: "marlow_halo",
     caption:
-      "Halo — rechargeable patio lantern for the table. USB-C, 8hr amber, IPX4. $39. Free tracked US shipping. Card on Stripe. Holds the evening. Get yours:",
+      "Halo sits on the table. Rechargeable patio lantern, USB-C, 8hr amber, IPX4. $39. Free tracked US shipping from the warehouse when the charge clears. Card on Stripe. Holds the evening. Get yours:",
   },
   {
     id: "filament",
